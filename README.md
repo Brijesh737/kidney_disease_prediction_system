@@ -1,4 +1,7 @@
 # Chronic-Kidney-Disease-Prediction
+
+[View Live](https://kidney-disease-prediction-system.onrender.com/)
+
 The goal of this project is predit the chronic kidney disease using parameters such as Specific Gravity, Hyper Tension, Hemoglobin, Diabetes Mellitus, Albumin
 , Appetite, Red Blood Cell Count, Pus Cell etc.
 
